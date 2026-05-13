@@ -1,0 +1,4 @@
+pan-aisecurity
+azure-identity
+azure-ai-projects
+python-dotenv
