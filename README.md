@@ -140,5 +140,4 @@ If an error occurs, the script will display a descriptive error message and exit
 ## API Documentation
 
 - **AIRS API**: https://pan.dev/prisma-airs/api/scan-sync-request/
-- **Azure AI Projects**: https://learn.microsoft.com/en-us/python/api/azure-ai-projects/</content>
-<parameter name="filePath">/Users/mgollop/Documents/VScode/foundry-airs-python/README.md
+- **Azure AI Projects**: https://learn.microsoft.com/en-us/python/api/azure-ai-projects/
